@@ -1,0 +1,31 @@
+{
+  "name": "claude-ctx-statusbar",
+  "displayName": "Claude Context Status Bar",
+  "description": "Shows live Claude Code context usage (% of context window) in the VS Code status bar.",
+  "version": "0.0.1",
+  "publisher": "gredis",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://example.local/claude-ctx-statusbar" },
+  "engines": { "vscode": "^1.74.0" },
+  "extensionKind": ["workspace"],
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Claude Context Status Bar",
+      "properties": {
+        "claudeCtx.script": {
+          "type": "string",
+          "default": "~/.claude/status_lines/ctx_statusbar.py",
+          "description": "Path to the python probe script."
+        },
+        "claudeCtx.intervalSeconds": {
+          "type": "number",
+          "default": 5,
+          "description": "How often to refresh the status bar item (seconds)."
+        }
+      }
+    }
+  }
+}
