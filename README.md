@@ -77,6 +77,13 @@ appears on the right side of the status bar.
   the **latest** response (the most-recently-written transcript).
 - Auto-compact near the limit is handled by Claude Code itself; this is display-only.
 
+## Related
+
+- [claude-ctx-chat-statusbar](https://github.com/natakister/claude-ctx-chat-statusbar) — a
+  per-chat variant by Natalia Kister, built on this extension's idea. Instead of one number
+  per workspace, it follows the focused chat tab (active tab → aiTitle → session → context %),
+  so each open chat reports its own usage.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
